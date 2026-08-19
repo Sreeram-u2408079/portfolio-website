@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  background-color: lightblue;
+}
+
+main {
+  padding: 20px;
+  min-height: 200px;
+  background-color: whitesmoke;
+}
+
+footer {
+  padding: 20px;
+  background-color: lightgray;
+}
